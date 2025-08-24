@@ -1,0 +1,28 @@
+@page
+
+@{
+    ViewData["Title"] = "Demo1";
+    // C# code block
+    string greeting = "Hello, Razor!";
+    int counter = 5;
+
+}
+
+<h1>@greeting</h1>
+<p>The UTC timine is : @DateTime.UtcNow</p>
+<p>Conditional Example</p>
+@if (counter > 0)
+{
+    <p>Counter is positive: @counter</p>
+}
+else
+{
+    <p>Counter is not positive.</p>
+}
+
+<h3>Loo[ Example</h3>
+
+@for (int i = 1; i <= counter; i++)
+{
+    <p>Iteration @i</p>
+}
